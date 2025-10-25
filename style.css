@@ -1,0 +1,71 @@
+*{
+    background-image: url(./image\ 3.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    max-width: 500px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(8px);
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.m-heading{
+    display: block;
+    width: 100%;
+    text-align: center;     
+    margin: 0 0 20px 0;     
+    font-family:'Times New Roman', Times, serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    background: transparent;
+    padding: 0;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6); 
+}
+
+form{
+    padding: 30px;
+    margin-left: 30px;
+}
+
+.foaminfo {
+    height: 20px;
+    border: 1px solid cadetblue;
+    padding: 10px 14px;
+    margin-left: 9px;
+    border-radius: 15px;
+    box-shadow: 0px 2px 0px ;
+}
+
+.submitbtn{
+    height: 35px;
+    width: 120px;
+    padding: 5px;
+    border-radius: 15px;
+    font-weight: bold;
+    box-shadow: 0px 2px 5px ;
+    background: linear-gradient(90deg,#21d4fd,#1e9bd1);
+
+    
+}
+
+label{
+    display: inline;
+    width: 140px;
+    margin-bottom: 24px;
+    font-weight: bold;
+    font-size: large;
+}
